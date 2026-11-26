@@ -15,7 +15,7 @@ Pilote du noyau Linux (DKMS) permettant de restaurer la touche **Verr. Maj (Caps
 
 ## Installation
 ```bash
-git clone https://github.com<votre-nom-utilisateur>/bring_my_caps_back.git
+git clone https://github.com/react-ninjia/bring_my_caps_back.git
 cd bring_my_caps_back
 chmod +x install.sh uninstall.sh
 sudo ./install.sh
